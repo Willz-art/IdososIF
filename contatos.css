@@ -1,50 +1,210 @@
-.cima{
-    text-align: center;
-    color: lightgreen;
-    position: fixed;
-    width: 100%;
-    display: flex;
-    flex-direction: 1;
-    background: #10281e;
-    border: 0;
-    height: 10vh;
-    align-items: center;
-    justify-content: center;
-}
-body{
+* {
     margin: 0;
-    background: #124932;
+    padding: 0;
+    box-sizing: border-box;
 }
-#bol{
-    background: lightgreen;
-    width: 25vw;
-    height: 50vh;
-    border-radius:20px ;
+
+body {
+    font-family: "Nunito Sans", Arial, sans-serif;
+    background: #e8f2e9;
+    color: #173d2c;
+    line-height: 1.7;
 }
-#prof{
-    background: lightgreen;
-    width: 25vw;
-    height: 50vh;
-    border-radius:20px ;
+
+h1, h2, h3 {
+    font-family: "Fraunces", Georgia, serif;
 }
-.imagens{
+
+
+
+.cabecalho {
+    background: white;
+    padding: 10px 7%;
     display: flex;
-    gap: 10%;
     align-items: center;
+    justify-content: space-between;
+    border-bottom: 4px solid #17633f;
+}
+
+.marca {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    text-decoration: none;
+    color: #17633f;
+}
+
+.marca img {
+    height: 80px;
+}
+
+.marca-texto {
+    display: flex;
+    flex-direction: column;
+}
+
+.marca-texto strong {
+    font-size: 20px;
+}
+
+.menu {
+    display: flex;
+    gap: 25px;
+}
+
+.menu a {
+    color: #17633f;
+    text-decoration: none;
+    font-weight: bold;
+}
+.menu a:hover{
+    color: #d8232a;
+    border-bottom:2px solid #d8232a;
+
+}
+.menu .ativo{
+    color: #d8232a;
+}
+
+.banner-pagina {
+    background: #17633f;
+    color: white;
+    text-align: center;
+    padding: 60px 10%;
+}
+
+.banner-pagina h1 {
+    font-size: 45px;
+    margin: 8px 0;
+    animation: aparecer 1s;
+}
+
+.contato-container {
+    padding: 50px 9%;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 35px;
+    align-items: start;
+}
+
+.contato-info {
+    animation: da-esquerda 1s;
+}
+
+.subtitulo {
+    color: #21804f;
+    font-weight: bold;
+}
+
+.contato-info h2,
+.formulario h2 {
+    color: #17633f;
+    margin-bottom: 15px;
+}
+
+.informacao {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    background: #d5e9d8;
+    padding: 15px;
+    margin-top: 15px;
+    border-radius: 10px;
+    transition: 0.3s;
+}
+
+.informacao:hover {
+    transform: translateX(8px);
+}
+
+.icone {
+    font-size: 28px;
+}
+
+.informacao strong {
+    color: #17633f;
+}
+
+
+.formulario {
+    background: white;
+    padding: 28px;
+    border-radius: 12px;
+    border-top: 7px solid #17633f;
+    animation: da-direita 1s;
+}
+
+.formulario form {
+    display: flex;
+    flex-direction: column;
+}
+
+.formulario label {
+    margin: 12px 0 5px;
+    font-weight: bold;
+    color: #17633f;
+}
+
+.formulario input,
+.formulario textarea {
     width: 100%;
-    justify-content: center;
-    position: relative;
-    top: 100px;
+    padding: 11px;
+    border: 2px solid #b9d4be;
+    border-radius: 6px;
+    font: inherit;
 }
-#if{
-    height: 20vh;
-    justify-content: center;
-    margin-top:1%;
-    position: relative;
-    right: 800px;
+
+.formulario input:focus,
+.formulario textarea:focus {
+    outline: none;
+    border-color: #21804f;
 }
-#titulo{
-    position: relative;
-    right: 150px;
-    font-family: Arial, Helvetica, sans-serif;
+
+.botao {
+    margin-top: 20px;
+    background: #17633f;
+    color: white;
+    padding: 12px 25px;
+    border: 0;
+    border-radius: 30px;
+    font: inherit;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.botao:hover {
+    background: #21804f;
+    transform: translateY(-4px);
+}
+
+
+.rodape {
+    background: #d5e9d8;
+    border-top: 4px solid #17633f;
+    padding: 25px 7%;
+    display: flex;
+    align-items: center;
+    gap: 25px;
+}
+
+.rodape img {
+    height: 100px;
+}
+
+.rodape strong {
+    color: #17633f;
+}
+
+
+@media (max-width: 800px) {
+    .cabecalho,
+    .rodape {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .contato-container {
+        grid-template-columns: 1fr;
+    }
 }
