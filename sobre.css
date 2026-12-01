@@ -82,13 +82,37 @@ h1, h2, h3 {
 
 .conteudo-sobre {
     background: white;
-    padding: 60px 9%;
+    padding: 0px 5%;
     display: grid;
     grid-template-columns: 1fr 1fr;
     align-items: center;
     gap: 40px;
 }
+#mov{
+    margin-top: 5%;
+}
+#m h2{
+    margin-top: 3%;
+}
+#mov hr{
 
+    border: 2px solid #21804f   ;
+}
+.trm{
+    display: flex;
+}
+#e{
+    position: relative;
+    left: 40%;
+}
+#er{
+    position: relative;
+    left: 15%;
+}
+.trm hr{
+    position: relative;
+    left: 26%;
+}
 .subtitulo {
     color: #21804f;
     font-weight: bold;
@@ -107,7 +131,10 @@ h1, h2, h3 {
 .imagem-sobre {
     overflow: hidden;
     border-radius: 12px;
-    width: 60%;
+    width: 100%;
+    height: 70%;
+    margin: 0;
+    padding: 0;
 }
 
 .imagem-sobre img {
@@ -232,3 +259,4 @@ h1, h2, h3 {
         grid-template-columns: 1fr;
     }
 }
+
