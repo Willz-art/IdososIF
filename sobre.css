@@ -107,6 +107,7 @@ h1, h2, h3 {
 .imagem-sobre {
     overflow: hidden;
     border-radius: 12px;
+    width: 60%;
 }
 
 .imagem-sobre img {

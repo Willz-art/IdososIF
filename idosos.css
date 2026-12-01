@@ -113,8 +113,9 @@ h1, h2, h3 {
 }
 
 .logo-grande {
-    width: 300px;
+    width: 100%;
     animation: flutuar 4s infinite;
+    border-radius: 20px;
 }
 
 

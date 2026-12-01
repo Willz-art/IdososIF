@@ -132,32 +132,21 @@ h1, h2, h3 {
     border-radius: 12px;
     border-top: 7px solid #17633f;
     animation: da-direita 1s;
-}
-
-.formulario form {
     display: flex;
     flex-direction: column;
+    gap: 50px;
+    text-decoration: none;
+    position: relative;
+    top: 29%;
+    left: 15%;
 }
-
-.formulario label {
-    margin: 12px 0 5px;
-    font-weight: bold;
-    color: #17633f;
+.formulario h2{
+    margin-bottom: 5%;
 }
-
-.formulario input,
-.formulario textarea {
-    width: 100%;
-    padding: 11px;
-    border: 2px solid #b9d4be;
-    border-radius: 6px;
-    font: inherit;
-}
-
-.formulario input:focus,
-.formulario textarea:focus {
-    outline: none;
-    border-color: #21804f;
+.formulario hr{
+    border: none;
+    height: 2px;
+    background-color: #17633f;
 }
 
 .botao {
@@ -170,12 +159,13 @@ h1, h2, h3 {
     font: inherit;
     font-weight: bold;
     cursor: pointer;
-    transition: 0.3s;
+    transition: all 0.3s;
+    text-decoration: none;
 }
 
 .botao:hover {
     background: #21804f;
-    transform: translateY(-4px);
+    transform: scale(1.05);
 }
 
 
