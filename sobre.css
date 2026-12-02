@@ -15,8 +15,6 @@ h1, h2, h3 {
     font-family: "Fraunces", Georgia, serif;
 }
 
-
-
 .cabecalho {
     background: white;
     padding: 10px 7%;
@@ -57,15 +55,15 @@ h1, h2, h3 {
     text-decoration: none;
     font-weight: bold;
 }
-.menu a:hover{
-    color: #d8232a;
-    border-bottom:2px solid #d8232a;
 
-}
-.menu .ativo{
+.menu a:hover {
     color: #d8232a;
+    border-bottom: 2px solid #d8232a;
 }
 
+.menu .ativo {
+    color: #d8232a;
+}
 
 .banner-pagina {
     background: #17633f;
@@ -88,31 +86,38 @@ h1, h2, h3 {
     align-items: center;
     gap: 40px;
 }
-#mov{
+
+#mov {
     margin-top: 5%;
 }
-#m h2{
+
+#m h2 {
     margin-top: 3%;
 }
-#mov hr{
 
-    border: 2px solid #21804f   ;
+#mov hr {
+    border: 2px solid #21804f;
 }
-.trm{
+
+.trm {
     display: flex;
 }
-#e{
+
+#e {
     position: relative;
     left: 40%;
 }
-#er{
+
+#er {
     position: relative;
     left: 15%;
 }
-.trm hr{
+
+.trm hr {
     position: relative;
     left: 26%;
 }
+
 .subtitulo {
     color: #21804f;
     font-weight: bold;
@@ -189,7 +194,6 @@ h1, h2, h3 {
     font-size: 40px;
 }
 
-
 .modalidades {
     background: #d5e9d8;
 }
@@ -246,17 +250,124 @@ h1, h2, h3 {
     color: #17633f;
 }
 
+/* --- RESPONSIVIDADE ADICIONADA --- */
+@media (max-width: 1024px) {
+    .conteudo-sobre {
+        padding: 40px 5%;
+        gap: 25px;
+    }
+
+    .imagem-sobre {
+        height: auto;
+    }
+
+    #er {
+        left: 5%;
+    }
+
+    .trm hr {
+        left: 12%;
+    }
+
+    #e {
+        left: 18%;
+    }
+}
 
 @media (max-width: 800px) {
     .cabecalho,
     .rodape {
         flex-direction: column;
         text-align: center;
+        gap: 15px;
+    }
+
+    .marca {
+        flex-direction: column;
+    }
+
+    .menu {
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 15px;
+    }
+
+    .banner-pagina {
+        padding: 40px 6%;
+    }
+
+    .banner-pagina h1 {
+        font-size: 32px;
     }
 
     .conteudo-sobre,
     .lista-modalidades {
         grid-template-columns: 1fr;
     }
+
+    .conteudo-sobre {
+        padding: 35px 6%;
+    }
+
+    .bloco-texto h2,
+    .objetivos h2,
+    .modalidades h2 {
+        font-size: 26px;
+    }
+
+    .objetivos,
+    .modalidades {
+        padding: 40px 6%;
+    }
+
+    .item:hover {
+        transform: none;
+    }
+
+    /* Ajuste da seção Cronograma (#mov e .trm) para não vazar da tela */
+    #mov {
+        flex-direction: column;
+        text-align: left;
+    }
+
+    #mov strong {
+        font-size: 22px;
+    }
+
+    .trm {
+        flex-direction: column;
+        gap: 15px;
+        width: 100%;
+    }
+
+    #er,
+    #e,
+    .trm hr {
+        position: static;
+        left: auto;
+        width: 100%;
+    }
 }
 
+@media (max-width: 480px) {
+    .marca img {
+        height: 65px;
+    }
+
+    .banner-pagina h1 {
+        font-size: 28px;
+    }
+
+    .item {
+        flex-direction: column;
+        gap: 8px;
+    }
+
+    .item br {
+        display: none;
+    }
+
+    .rodape img {
+        height: 80px;
+    }
+}

@@ -15,8 +15,6 @@ h1, h2, h3 {
     font-family: "Fraunces", Georgia, serif;
 }
 
-
-
 .cabecalho {
     background: white;
     padding: 10px 7%;
@@ -57,12 +55,13 @@ h1, h2, h3 {
     text-decoration: none;
     font-weight: bold;
 }
-.menu a:hover{
-    color: #d8232a;
-    border-bottom:2px solid #d8232a;
 
+.menu a:hover {
+    color: #d8232a;
+    border-bottom: 2px solid #d8232a;
 }
-.menu .ativo{
+
+.menu .ativo {
     color: #d8232a;
 }
 
@@ -125,7 +124,6 @@ h1, h2, h3 {
     color: #17633f;
 }
 
-
 .formulario {
     background: white;
     padding: 28px;
@@ -140,10 +138,12 @@ h1, h2, h3 {
     top: 29%;
     left: 15%;
 }
-.formulario h2{
+
+.formulario h2 {
     margin-bottom: 5%;
 }
-.formulario hr{
+
+.formulario hr {
     border: none;
     height: 2px;
     background-color: #17633f;
@@ -168,7 +168,6 @@ h1, h2, h3 {
     transform: scale(1.05);
 }
 
-
 .rodape {
     background: #d5e9d8;
     border-top: 4px solid #17633f;
@@ -186,15 +185,96 @@ h1, h2, h3 {
     color: #17633f;
 }
 
+/* --- RESPONSIVIDADE ADICIONADA --- */
+@media (max-width: 1024px) {
+    .contato-container {
+        padding: 40px 6%;
+        gap: 25px;
+    }
+
+    .formulario {
+        position: static;
+        top: auto;
+        left: auto;
+    }
+}
 
 @media (max-width: 800px) {
     .cabecalho,
     .rodape {
         flex-direction: column;
         text-align: center;
+        gap: 15px;
+    }
+
+    .marca {
+        flex-direction: column;
+    }
+
+    .menu {
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 15px;
+    }
+
+    .banner-pagina {
+        padding: 40px 6%;
+    }
+
+    .banner-pagina h1 {
+        font-size: 32px;
     }
 
     .contato-container {
         grid-template-columns: 1fr;
+        padding: 35px 6%;
+    }
+
+    .informacao:hover {
+        transform: none;
+    }
+
+    /* Reseta o deslocamento lateral que empurrava o card para fora da tela */
+    .formulario {
+        position: static;
+        top: auto;
+        left: auto;
+        width: 100%;
+        gap: 30px;
+    }
+
+    .botao {
+        display: inline-block;
+        margin-top: 10px;
+    }
+}
+
+@media (max-width: 480px) {
+    .marca img {
+        height: 65px;
+    }
+
+    .banner-pagina h1 {
+        font-size: 28px;
+    }
+
+    .informacao {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 5px;
+        word-break: break-word;
+    }
+
+    .formulario {
+        padding: 22px 18px;
+    }
+
+    .botao {
+        width: 100%;
+        text-align: center;
+    }
+
+    .rodape img {
+        height: 80px;
     }
 }

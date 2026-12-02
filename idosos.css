@@ -254,3 +254,212 @@ h1, h2, h3 {
         width: 200px;
     }
 }
+
+
+/* RESPONSIVIDADE - ADICIONADA SEM ALTERAR OS ESTILOS ORIGINAIS */
+
+/* Tablets e telas médias */
+@media (max-width: 800px) {
+    .cabecalho {
+        gap: 15px;
+        padding: 15px 5%;
+    }
+
+    .menu {
+        justify-content: center;
+        flex-wrap: wrap;
+        gap: 12px 22px;
+    }
+
+    .hero {
+        padding: 50px 6%;
+        gap: 25px;
+    }
+
+    .hero h1 {
+        font-size:  clamp(38px, 7vw, 50px);
+    }
+
+    .hero h2 {
+        font-size: 22px;
+    }
+
+    .introducao,
+    .beneficios {
+        padding: 45px 6%;
+    }
+
+    .rodape {
+        padding: 25px 5%;
+    }
+}
+
+/* Celulares */
+@media (max-width: 600px) {
+    .cabecalho {
+        padding: 15px 5%;
+    }
+
+    .marca {
+        justify-content: center;
+    }
+
+    .marca img {
+        height: 65px;
+    }
+
+    .marca-texto strong {
+        font-size: 18px;
+    }
+
+    .menu {
+        width: 100%;
+        gap: 10px 18px;
+    }
+
+    .menu a {
+        font-size: 15px;
+    }
+
+    .hero {
+        padding: 40px 6%;
+        grid-template-columns: 1fr;
+        text-align: center;
+    }
+
+    .hero h1 {
+        font-size: 40px;
+        line-height: 1.15;
+    }
+
+    .hero h2 {
+        font-size: 20px;
+    }
+
+    .hero p {
+        font-size: 15px;
+    }
+
+    .hero-logo {
+        margin-top: 10px;
+    }
+
+    .logo-grande {
+        width: min(100%, 230px);
+    }
+
+    .etiqueta {
+        font-size: 13px;
+        padding: 6px 12px;
+    }
+
+    .botao {
+        padding: 11px 20px;
+        font-size: 14px;
+    }
+
+    .introducao,
+    .beneficios {
+        padding: 40px 6%;
+    }
+
+    .introducao h2,
+    .beneficios h2 {
+        font-size: 27px;
+        line-height: 1.25;
+    }
+
+    .introducao p,
+    .descricao,
+    .card p {
+        font-size: 15px;
+    }
+
+    .grade-cards {
+        grid-template-columns: 1fr;
+        gap: 15px;
+    }
+
+    .card {
+        padding: 22px 18px;
+    }
+
+    .chamada {
+        padding: 40px 6%;
+    }
+
+    .chamada h2 {
+        font-size: 27px;
+        line-height: 1.25;
+    }
+
+    .chamada p {
+        font-size: 15px;
+    }
+
+    .rodape {
+        padding: 25px 6%;
+        gap: 12px;
+        text-align: center;
+    }
+
+    .rodape img {
+        height: 75px;
+    }
+
+    .rodape p,
+    .rodape small {
+        font-size: 14px;
+    }
+}
+
+/* Celulares muito estreitos */
+@media (max-width: 360px) {
+    .marca {
+        gap: 8px;
+    }
+
+    .marca img {
+        height: 55px;
+    }
+
+    .marca-texto strong {
+        font-size: 16px;
+    }
+
+    .marca-texto small {
+        font-size: 12px;
+    }
+
+    .menu {
+        gap: 8px 14px;
+    }
+
+    .menu a {
+        font-size: 14px;
+    }
+
+    .hero h1 {
+        font-size: 34px;
+    }
+
+    .hero h2 {
+        font-size: 18px;
+    }
+
+    .introducao h2,
+    .beneficios h2,
+    .chamada h2 {
+        font-size: 24px;
+    }
+}
+
+/* Evita que imagens e textos ultrapassem a largura da tela */
+img {
+    max-width: 100%;
+    height: auto;
+}
+
+body {
+    overflow-x: hidden;
+}
